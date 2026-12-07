@@ -1,1 +1,20 @@
-{"keys":[{"kid":"jenkins-aws-oidc-token","alg":"RS256","use":"sig","kty":"RSA","n":"rs1jWQeNuV-TFXspgPl1BbRfEK86_aewmfm1zvX1CYEUjZKH1L1x5ThvfMXmzak61VV_S4NF94WRN5lXYJtQNVxIG9afEGFr03pZ7Xm5iJG35LdXpo3w_xObGSIwZ2svvVJJX66bhoIJ9ZLBvVFMMUAJs9sRlo2SLxskGkaFTHg5WAR5X-81B3_Us6me9uET9i3C3lTIyzptegumIQ6C1ClSmbsinVrF6lf0WCVbjK9lhvCKhh7qAWi0vPOYU0UaJet1ZwZ83pSC6nnBU3DmfTMBL-rFMC1zFEQ1QYOhrJlfL6NmYKBtEXAmFWAVE2kASQieTijxpYi3RhAtVga56w","e":"AQAB"}]}
+{
+  "keys": [
+    {
+      "kid": "jenkins-aws-oidc-token",
+      "alg": "RS256",
+      "use": "sig",
+      "kty": "RSA",
+      "n": "rs1jWQeNuV-TFXspgPl1BbRfEK86_aewmfm1zvX1CYEUjZKH1L1x5ThvfMXmzak61VV_S4NF94WRN5lXYJtQNVxIG9afEGFr03pZ7Xm5iJG35LdXpo3w_xObGSIwZ2svvVJJX66bhoIJ9ZLBvVFMMUAJs9sRlo2SLxskGkaFTHg5WAR5X-81B3_Us6me9uET9i3C3lTIyzptegumIQ6C1ClSmbsinVrF6lf0WCVbjK9lhvCKhh7qAWi0vPOYU0UaJet1ZwZ83pSC6nnBU3DmfTMBL-rFMC1zFEQ1QYOhrJlfL6NmYKBtEXAmFWAVE2kASQieTijxpYi3RhAtVga56w",
+      "e": "AQAB"
+    },
+    {
+      "kid": "jenkins-kubernetes-oidc-token",
+      "alg": "RS256",
+      "use": "sig",
+      "kty": "RSA",
+      "n": "sJEGk5B96Y8MbRDj0pzNtdRHfN1kenJeEMSyd6WlaxzRSRzEV-FgHdvJBpHgKVjGuxli0eBsKA9PJKS3GyWSgjbSaQNZRjyj3MSuzLK8n18rgLEUHC3GC6S_lpgzNWQij8iT7W8lkg7olg2rjPi3kp_KMZtkh8ozOKHLo7MVOMLUVDEpLUDJJuwFw5GVplWlpER-I7i-Mcjxks40MYdfE7S9zXLz0TNvUOU9T1r1bos4owZ202eUgfwFFiJaUeSZqLjYoZBwSnc8raewX8EJWiicwiyMQpsBW23npwuF9KCCGOO7isuFGHNgsgBGEChtYWhiTVeBIvjnoqc-fsz60Q",
+      "e": "AQAB"
+    }
+  ]
+}
